@@ -1,0 +1,28 @@
+[
+  {
+    "id": "1dia",
+    "titulo": "Parnaíba em 1 dia",
+    "passos": [
+      "Manhã: centro histórico, Catedral de N. Sra. da Graça e Porto das Barcas",
+      "Tarde: passeio de barco no Delta do Parnaíba (revoada dos guarás)",
+      "Noite: jantar no Porto das Barcas"
+    ]
+  },
+  {
+    "id": "2dias",
+    "titulo": "Parnaíba e praias em 2 dias",
+    "passos": [
+      "Dia 1: roteiro 'Parnaíba em 1 dia'",
+      "Dia 2 manhã: Lagoa do Portinho",
+      "Dia 2 tarde: Praia de Atalaia e pôr do sol na Pedra do Sal"
+    ]
+  },
+  {
+    "id": "3dias",
+    "titulo": "Litoral do Piauí em 3 dias",
+    "passos": [
+      "Dias 1 e 2: roteiro 'Parnaíba e praias em 2 dias'",
+      "Dia 3: Barra Grande e Cajueiro-Rei, em Cajueiro da Praia"
+    ]
+  }
+]

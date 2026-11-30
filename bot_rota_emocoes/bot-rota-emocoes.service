@@ -1,0 +1,16 @@
+[Unit]
+Description=Bot Telegram - Guia Rota das Emocoes
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+User=relatorios
+Group=relatorios
+WorkingDirectory=/home/relatorios/bot_rota_emocoes
+EnvironmentFile=/home/relatorios/bot_rota_emocoes/.env
+ExecStart=/home/relatorios/bot_rota_emocoes/venv/bin/python bot.py
+Restart=always
+RestartSec=5
+
+[Install]
+WantedBy=multi-user.target
